@@ -1,0 +1,8 @@
+=== Kolam Analysis ===
+grid_size: 3x4
+dot_count: 12
+avg_spacing: 89.73
+rotational_symmetry: order 1
+reflection_symmetry: ['horizontal', 'vertical']
+closed_loops: 739
+summary: Detected a 3x4 dot grid with 12 dots. Average spacing is 89.7 pixels. Pattern shows 1-fold rotational symmetry and horizontal, vertical mirror symmetry. Contains approximately 739 closed loops.

@@ -1,0 +1,13 @@
+{
+    "grid_size": "3x3",
+    "dot_count": 9,
+    "avg_spacing": 50.0,
+    "rotational_symmetry": "order 4",
+    "reflection_symmetry": [
+        "horizontal",
+        "vertical",
+        "diagonal"
+    ],
+    "closed_loops": 0,
+    "summary": "Detected a 3x3 dot grid with 9 dots. Average spacing is 50.0 pixels. Pattern shows 4-fold rotational symmetry and horizontal, vertical, diagonal mirror symmetry. Contains approximately 0 closed loops."
+}

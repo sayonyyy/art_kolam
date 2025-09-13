@@ -1,0 +1,10 @@
+{
+    "grid_size": "3x4",
+    "num_dots": 12,
+    "rotational_symmetry": "order 1",
+    "reflection_symmetry": [
+        "horizontal",
+        "vertical"
+    ],
+    "num_paths": 48
+}

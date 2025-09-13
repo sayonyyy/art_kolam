@@ -1,0 +1,10 @@
+=== Kolam Design Analysis ===
+Grid Size: 5x4
+Dot Count: 20
+Average Spacing: 63.0 pixels
+Rotational Symmetry: order 1
+Reflection Symmetry: vertical
+Closed Loops: 1040
+
+Summary:
+Detected a 5x4 dot grid with 20 dots. Average spacing is 63.0 pixels. Pattern shows 1-fold rotational symmetry and vertical mirror symmetry. Contains approximately 1040 closed loops.
